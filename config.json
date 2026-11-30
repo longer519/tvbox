@@ -256,17 +256,6 @@
    }
   },
   {
-   "key": "kkzy.me",
-   "name": "成人23",
-   "type": 1,
-   "api": "https://kkzy.me/api.php/provide/vod/",
-   "searchable": 1,
-   "style": {
-    "type": "rect",
-    "ratio": 1.33
-   }
-  },
-  {
    "key": "shayuapi.com",
    "name": "成人24",
    "type": 1,

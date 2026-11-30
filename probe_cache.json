@@ -27,7 +27,7 @@
  "https://www.msnii.com/api/xml.php": true,
  "https://www.xrbsp.com/api/xml.php": true,
  "https://www.kxgav.com/api/xml.php": true,
- "https://kkzy.me/api.php/provide/vod/": true,
+ "https://kkzy.me/api.php/provide/vod/": false,
  "https://shayuapi.com/api.php/provide/vod/": true,
  "https://www.afasu.com/api/xml.php": false,
  "https://lbapi9.com/api.php/provide/vod/": true,
