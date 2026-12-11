@@ -297,18 +297,6 @@
    "filterable": 0
   },
   {
-   "key": "MV_vod",
-   "name": "🎶明星┃MV",
-   "type": 1,
-   "api": "https://mv.wogg.link/mv/vod",
-   "style": {
-    "type": "oval"
-   },
-   "searchable": 1,
-   "quickSearch": 0,
-   "changeable": 0
-  },
-  {
    "key": "lf_js_search",
    "name": "搜索",
    "type": 3,
@@ -775,6 +763,15 @@
    "name": "野果短剧",
    "type": 3,
    "api": "./py/野果短剧.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1
+  },
+  {
+   "key": "py_黄果",
+   "name": "黄果 • 短剧",
+   "type": 3,
+   "api": "./py/黄果.py",
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1
