@@ -43,14 +43,6 @@
    "filterable": 1
   },
   {
-   "key": "vnzyz.com",
-   "name": "💕越南(直连)",
-   "type": 1,
-   "api": "https://vnzyz.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "filterable": 1
-  },
-  {
    "key": "laosebizy.com",
    "name": "💕老色逼(直连)",
    "type": 1,

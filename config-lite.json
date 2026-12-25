@@ -43,14 +43,6 @@
    "filterable": 1
   },
   {
-   "key": "vnzyz.com",
-   "name": "💕越南(直连)",
-   "type": 1,
-   "api": "https://vnzyz.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "filterable": 1
-  },
-  {
    "key": "laosebizy.com",
    "name": "💕老色逼(直连)",
    "type": 1,
@@ -169,6 +161,17 @@
    "name": "成人09",
    "type": 0,
    "api": "http://dadiapi.com/api.php",
+   "searchable": 1,
+   "style": {
+    "type": "rect",
+    "ratio": 1.33
+   }
+  },
+  {
+   "key": "api.11bat.com",
+   "name": "成人15",
+   "type": 0,
+   "api": "http://api.11bat.com/api.php/provide/vod/at/xml",
    "searchable": 1,
    "style": {
     "type": "rect",

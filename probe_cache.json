@@ -4,7 +4,7 @@
  "https://aosikazy.com/api.php/provide/vod/": true,
  "https://slapibf.com/api.php/provide/vod/?ac=list": true,
  "https://api.ddapi.cc/api.php/provide/vod/?ac=list": true,
- "https://vnzyz.com/api.php/provide/vod/?ac=list": true,
+ "https://vnzyz.com/api.php/provide/vod/?ac=list": false,
  "https://apilsbzy1.com/api.php/provide/vod/?ac=list": true,
  "http://fhapi9.com/api.php/provide/vod/?ac=list": true,
  "http://madouse.la/api.php/provide/vod/": true,
